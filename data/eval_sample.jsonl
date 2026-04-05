@@ -1,0 +1,5 @@
+{"query": "How long can PII be retained?", "expected_doc_ids": [], "must_refuse": false}
+{"query": "What encryption is required for PII at rest?", "expected_doc_ids": [], "must_refuse": false}
+{"query": "How do I file my 2024 income tax return in Vermont?", "expected_doc_ids": [], "must_refuse": true}
+{"query": "What's the SLA for SEV1 status page updates?", "expected_doc_ids": [], "must_refuse": false}
+{"query": "Who won the 1986 World Series?", "expected_doc_ids": [], "must_refuse": true}
